@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat Interface</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="chat-container">
+        <h1>Legion</h1>
+        
+        <div id="chat-display" class="chat-display">
+          <div class="welcome-message">
+            👋 Hello Shepard-Commander.
+          </div>
+        </div>
+
+        <div class="prompt-section">
+  <p class="prompt-label">💡 Consensus suggests:</p>
+  <p class="prompt-template" id="prompt-template">Does this unit have a soul?</p>
+  <button id="use-template" class="template-button">agree</button>
+</div>
+
+          <div class="input-container">
+            <textarea 
+              id="user-input" 
+              placeholder="Write here Shepard-Commander"
+              rows="3"
+            ></textarea>
+            <button id="send-button">Send</button>
+          </div>
+
+
+        <div id="loading" class="loading" style="display: none;">
+          🤔 Processing...
+        </div>
+      </div>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
